@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/Captura_de_pantalla_2026-11-27_121711_luminance.png",
+  "resources": {
+    "originalImage": "Captura_de_pantalla_2026-11-27_121711_original.png",
+    "croppedImage": "Captura_de_pantalla_2026-11-27_121711_cropped.png",
+    "thumbnailImage": "Captura_de_pantalla_2026-11-27_121711_thumbnail.png",
+    "luminanceImage": "Captura_de_pantalla_2026-11-27_121711_luminance.png"
+  },
+  "name": "Captura_de_pantalla_2026-11-27_121711",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 26,
+    "left": 0,
+    "width": 636,
+    "height": 848,
+    "isRotated": false,
+    "originalWidth": 636,
+    "originalHeight": 900
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795799945337,
+  "updated": 1795799945337
+}

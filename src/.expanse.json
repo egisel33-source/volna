@@ -1,0 +1,235 @@
+{
+  "entrySpaceId": "a2a22d3b-46f7-434f-80d7-35711736c9bc",
+  "objects": {
+    "236c4578-ca36-4ae6-8a62-59a3b5774e77": {
+      "components": {},
+      "geometry": null,
+      "id": "236c4578-ca36-4ae6-8a62-59a3b5774e77",
+      "imageTarget": {
+        "name": "Captura_de_pantalla_2026-11-27_121711"
+      },
+      "material": null,
+      "name": "Marcador · Captura_de_pantalla_2026-11-27_121711",
+      "order": 3.5,
+      "parentId": "a2a22d3b-46f7-434f-80d7-35711736c9bc",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "57ca745b-0b30-48df-956f-e064e7b0c2ca": {
+      "components": {},
+      "geometry": null,
+      "id": "57ca745b-0b30-48df-956f-e064e7b0c2ca",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "a2a22d3b-46f7-434f-80d7-35711736c9bc",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "6fa865e1-4738-423f-afd4-776299c7e563": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.75,
+            "demora": 0.08,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 0.7016129032258064
+      },
+      "id": "6fa865e1-4738-423f-afd4-776299c7e563",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/personaje_volna.mp4"
+        }
+      },
+      "name": "personaje_volna",
+      "order": 2.967492067925234,
+      "parentId": "236c4578-ca36-4ae6-8a62-59a3b5774e77",
+      "position": [
+        -0.053,
+        -0.02300000000000002,
+        0.3510000000000002
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1.0000000000000002
+      ],
+      "scale": [
+        1.2,
+        1.3,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
+    },
+    "a3eeee1b-7e05-47cd-beab-788f53ea627b": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.75,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": false,
+            "esVideo": false
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 4,
+        "height": 4
+      },
+      "id": "a3eeee1b-7e05-47cd-beab-788f53ea627b",
+      "material": {
+        "type": "basic",
+        "color": "#6a6a7d",
+        "roughness": 0.7
+      },
+      "name": "Plano",
+      "order": 0.967492067925234,
+      "parentId": "236c4578-ca36-4ae6-8a62-59a3b5774e77",
+      "position": [
+        0,
+        0,
+        -0.002
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shadow": {
+        "receiveShadow": true
+      }
+    },
+    "bd4d47ec-2776-40a7-90bc-5282980ebdfd": {
+      "components": {},
+      "geometry": null,
+      "id": "bd4d47ec-2776-40a7-90bc-5282980ebdfd",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "a2a22d3b-46f7-434f-80d7-35711736c9bc",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "e0dcac6c-0aa8-4c39-a0d5-dc5d7cb2d941": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "e0dcac6c-0aa8-4c39-a0d5-dc5d7cb2d941",
+      "material": null,
+      "name": "Cámara",
+      "order": 1.967492067925234,
+      "parentId": "236c4578-ca36-4ae6-8a62-59a3b5774e77",
+      "position": [
+        0,
+        0,
+        -0.027
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865475
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "a2a22d3b-46f7-434f-80d7-35711736c9bc": {
+      "activeCamera": "e0dcac6c-0aa8-4c39-a0d5-dc5d7cb2d941",
+      "id": "a2a22d3b-46f7-434f-80d7-35711736c9bc",
+      "name": "Espacio principal"
+    }
+  }
+}
